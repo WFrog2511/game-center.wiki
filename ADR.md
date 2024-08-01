@@ -5,3 +5,7 @@ Architecture Decision Record
 |eslint|linter, formatter|統一した書式にすることで、次の利点が得られる<br>・コード全体で統一性が生まれ、読みやすくなる。<br>・フォーマットの変更による変更差分が生じなくなる。よって変更点が見やすくなる。<br>・フォーマットのミスに起因するバグを抑えられる。<br>また、eslintは情報が多く、Biomeなどの他のLinterと比べても調査がしやすい。|
 |prettier|linter, formatter|eslintのみではルールの設定がしにくい。<br>よってプラグインとしてprettierを使うことで、Lintルールの管理コストを下げる。|
 |husky|gitのアクションで動くプログラム|コミット直前にformat,lint,testを行う。<br>これにより、状態の悪いコードがコミットされることを防ぐ。|
+|docker|コンテナプラットフォーム||
+|Phaser.js|ゲームエンジン|ゲーム開発のためにライブラリを用いる。<br>Akashic Engineやenchant.jsと比べて、機能が豊富で情報も多い。|
+|Next.js|フロントエンドフレームワーク||
+|socket.io|リアルタイム双方向通信ライブラリ||
